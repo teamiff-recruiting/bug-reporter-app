@@ -25,9 +25,8 @@ interface Report {
   description: string;
   contactName: string;
   contactEmail: string;
-  status: 'NEW' | 'APPROVED' | 'RESOLVED';
+  status: 'NEW';
   createdAt: number;
-  approvedAt?: number;
   attachmentUrl: string;
 }
 
@@ -55,9 +54,8 @@ const reports: Report[] = [
     description: 'Add dark mode support for better accessibility',
     contactName: 'Bob Smith',
     contactEmail: 'bob@example.com',
-    status: 'APPROVED',
+    status: 'NEW',
     createdAt: Date.now() - 86400000 * 5,
-    approvedAt: Date.now() - 86400000 * 2,
     attachmentUrl: '/uploads/placeholder.txt'
   },
   {
@@ -66,9 +64,8 @@ const reports: Report[] = [
     description: 'Form validation not working on mobile devices',
     contactName: 'Carol Davis',
     contactEmail: 'carol@example.com',
-    status: 'RESOLVED',
+    status: 'NEW',
     createdAt: Date.now() - 86400000 * 7,
-    approvedAt: Date.now() - 86400000 * 4,
     attachmentUrl: '/uploads/placeholder.txt'
   }
 ];

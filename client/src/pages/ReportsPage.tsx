@@ -22,11 +22,9 @@ export function ReportsPage() {
         <ul>
           <li>Issue type and description</li>
           <li>Contact name and email</li>
-          <li>Status (NEW / APPROVED / RESOLVED)</li>
+          <li>Status</li>
           <li>Created date</li>
-          <li>Approved date (if applicable)</li>
           <li>Attachment link</li>
-          <li>Action buttons (Approve / Resolve)</li>
         </ul>
       </div>
     </div>

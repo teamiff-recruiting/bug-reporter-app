@@ -4,9 +4,8 @@ export interface Report {
   description: string;
   contactName: string;
   contactEmail: string;
-  status: 'NEW' | 'APPROVED' | 'RESOLVED';
+  status: 'NEW';
   createdAt: number;
-  approvedAt?: number;
   attachmentUrl: string;
 }
 
